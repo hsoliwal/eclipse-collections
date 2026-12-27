@@ -14,19 +14,37 @@
 * Improved Javadoc for 'Sets' factory class ([#782](https://github.com/eclipse-collections/eclipse-collections/issues/782))
 * Rewritten the category index for `RichIterable`
 * Added Javadoc category index to:
+  * `ImmutableCollection`
   * `ImmutableList`
+  * `ImmutableSet`
   * `Iterate`
   * `ListIterable`
+  * `MutableCollection`
   * `MutableList`
+  * `MutableSet`
+  * `ParallelIterable`
+  * `PrimitiveIterable`
+  * `SetIterable`
 
 ## API Changes
 * Added category annotations package
 * Added category annotations to:
+  * `ImmutableCollection`
   * `ImmutableList`
+  * `ImmutableSet`
   * `Iterate`
   * `ListIterable`
+  * `MutableCollection`
   * `MutableList`
+  * `MutableSet`
+  * `ParallelIterable`
+  * `PrimitiveIterable`
   * `RichIterable`
+  * `SetIterable`
+
+## Tests
+* Upgrade to JUnit 6
+* Added tests and utilities to verify category annotations and javadoc category indexes.
 
 13.0.0
 ====================
