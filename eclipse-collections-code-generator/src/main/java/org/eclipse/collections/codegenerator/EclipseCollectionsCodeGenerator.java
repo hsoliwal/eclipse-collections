@@ -83,6 +83,8 @@ public class EclipseCollectionsCodeGenerator
 
             if (hasTwoPrimitives)
             {
+                // A more specific template can own a subset of the pairs, independent of traversal order.
+                boolean hasPairFilter = templateFile.isDefined("skipPair");
                 for (Primitive primitive1 : Primitive.values())
                 {
                     if (primitive1 == Primitive.BOOLEAN && (skipBoolean || skipBooleanKeys))
@@ -92,6 +94,11 @@ public class EclipseCollectionsCodeGenerator
                     for (Primitive primitive2 : Primitive.values())
                     {
                         if (primitive2 == Primitive.BOOLEAN && skipBoolean)
+                        {
+                            continue;
+                        }
+                        if (hasPairFilter && Boolean.parseBoolean(
+                                this.executeTemplate(templateFile, "skipPair", primitive1, primitive2)))
                         {
                             continue;
                         }
