@@ -2,6 +2,8 @@ import "copyrightAndOthers.stg"
 
 hasTwoPrimitives() ::= "true"
 
+skipPair(primitive1, primitive2, sameTwoPrimitives) ::= "<sameTwoPrimitives>"
+
 targetPath() ::= "org/eclipse/collections/api/block/function/primitive"
 
 fileName(primitive1, primitive2, sameTwoPrimitives) ::= "<primitive1.name><primitive2.name>To<primitive2.name>Function"
